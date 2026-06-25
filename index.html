@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vastram by Deva - Discover premium, classic Indian sarees and handloom ethnic wear. Elegant custom craftsmanship in silk, organza, and Banarasi fabrics.">
+  <title>Vastram by Deva | Premium Classic Clothing Store</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- TOP MARQUEE BANNER -->
+  <div class="top-marquee">
+    <div class="marquee-content">
+      <span>✨ Classic Silk & Banarasi Sarees Collection ✨</span>
+      <span>• 100% Premium Handloom Quality •</span>
+      <span>🌟 FREE Shipping Across India 🌟</span>
+      <span>• Order Custom Sarees Direct on WhatsApp •</span>
+      <span>✨ Classic Silk & Banarasi Sarees Collection ✨</span>
+      <span>• 100% Premium Handloom Quality •</span>
+      <span>🌟 FREE Shipping Across India 🌟</span>
+    </div>
+  </div>
+
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <div class="nav-container">
+      <!-- Brand Logo Plaque & Title -->
+      <a href="#" class="brand" id="brand-home-link">
+        <div class="logo-container">
+          <img src="Images/logo.jpeg" alt="Vastram by Deva Logo" class="brand-logo" id="header-logo">
+        </div>
+        <div class="brand-info">
+          <span class="brand-name">VASTRAM</span>
+          <span class="brand-tagline">by Deva</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="nav-links" id="navigation-menu">
+        <a href="#" class="nav-item active" id="nav-home">Home</a>
+        <a href="#catalog-start" class="nav-item" id="nav-collection">Collections</a>
+        <a href="#about-start" class="nav-item" id="nav-about">Our Heritage</a>
+        <a href="#" class="nav-item" id="nav-admin-link">Admin Access</a>
+      </nav>
+
+      <!-- Navigation Actions -->
+      <div class="nav-actions">
+        <!-- Admin Indicator when logged in -->
+        <div class="admin-mode-indicator" id="admin-indicator">
+          <i class="fa-solid fa-user-shield"></i> Admin Active
+        </div>
+
+        <!-- Cart Trigger Button -->
+        <button class="nav-btn" id="cart-trigger" aria-label="Open Shopping Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-count" id="cart-badge-count">0</span>
+        </button>
+
+        <!-- Mobile Menu Hamburger -->
+        <button class="nav-btn hamburger" id="mobile-toggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= STOREFRONT VIEW ================= -->
+  <main id="storefront-view">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-container">
+        <div class="hero-logo-box">
+          <img src="Images/logo.jpeg" alt="Vastram by Deva Hero Logo" class="hero-logo-img" id="hero-logo">
+        </div>
+        <span class="hero-sub">Exquisite Handloom Sarees</span>
+        <h1 class="hero-title">Vastram by Deva<span>Divine Elegance in Every Thread</span></h1>
+        <p class="hero-desc">Indulge in a premium, hand-picked collection of timeless Indian sarees. From imperial Banarasi silks to delicate hand-painted organzas, drape yourself in pure luxury.</p>
+        <a href="#catalog-start" class="btn-primary">Explore Catalog</a>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHT FLAGS -->
+    <section class="highlights">
+      <div class="highlight-item">
+        <i class="fa-solid fa-gem"></i>
+        <h3>Pure Handlooms</h3>
+        <p>100% authentic silk and premium fabrics crafted by master weavers.</p>
+      </div>
+      <div class="highlight-item">
+        <i class="fa-solid fa-truck-fast"></i>
+        <h3>Complimentary Delivery</h3>
+        <p>Free, insured shipping to all regions across the country.</p>
+      </div>
+      <div class="highlight-item">
+        <i class="fa-solid fa-handshake"></i>
+        <h3>Direct Saree Selection</h3>
+        <p>Direct contact and saree personalization available via WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- PRODUCT CATALOG -->
+    <section class="catalog-section" id="catalog-start">
+      <div class="section-header">
+        <span class="section-sub">Royal Signature Collections</span>
+        <h2 class="section-title">The Masterpiece Catalog</h2>
+      </div>
+
+      <!-- Controls (Search, Category Filters, Pricing Sort) -->
+      <div class="catalog-controls">
+        <!-- Search bar -->
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" class="search-input" id="saree-search" placeholder="Search by name, fabric, or design...">
+        </div>
+
+        <!-- Dynamic Category filters loaded here -->
+        <div class="filter-group" id="category-filters-container">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+        <!-- Sort Select -->
+        <div class="sort-box">
+          <select id="price-sort" aria-label="Sort products by price">
+            <option value="default">Sort by: Featured</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="product-grid" id="catalog-grid">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- HERITAGE ABOUT SECTION -->
+    <section class="about-section" id="about-start">
+      <div class="about-container">
+        <div class="about-content">
+          <span class="about-tagline">Legacy of Craftsmanship</span>
+          <h2 class="about-title">Preserving Ancient Weaving Legacies</h2>
+          <p class="about-desc">At <strong>Vastram by Deva</strong>, we celebrate the divine heritage of Indian handlooms. Each saree is a labor of love, requiring weeks of dedication by skilled craftsmen who pass down their traditional weaving techniques through generations.</p>
+          <p class="about-desc">We work directly with weaver cooperatives to bring you imperial silks, intricate borders, and authentic motifs that honor our cultural history while maintaining premium quality standards.</p>
+          
+          <div class="about-badges">
+            <div class="badge-item">
+              <div class="badge-icon"><i class="fa-solid fa-award"></i></div>
+              <div class="badge-text">
+                <h4>Authenticity Certificate</h4>
+                <p>Every handloom saree features official weaver mark endorsements.</p>
+              </div>
+            </div>
+            <div class="badge-item">
+              <div class="badge-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <div class="badge-text">
+                <h4>Made-to-Measure Blouses</h4>
+                <p>Get matching blouses detailed by our master couturiers.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&q=80&w=800" alt="Weaving loom details showing golden borders">
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ================= SECURE ADMIN DASHBOARD ================= -->
+  <main id="admin-panel">
+    <div class="admin-header">
+      <div class="admin-title-area">
+        <h2 class="admin-title"><i class="fa-solid fa-user-gear"></i> Vastram Administration Portal</h2>
+        <p class="admin-desc">Manage your classic catalog, monitor listings, and customize settings.</p>
+      </div>
+      <button class="admin-exit-btn" id="admin-logout-btn">
+        <i class="fa-solid fa-right-from-bracket"></i> Exit Admin Mode
+      </button>
+    </div>
+
+    <!-- Stats Dashboard row -->
+    <div class="admin-dashboard-stats">
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-vest"></i></div>
+        <div class="stat-info">
+          <h3 id="stat-total-products">0</h3>
+          <p>Total Sarees</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-tags"></i></div>
+        <div class="stat-info">
+          <h3 id="stat-total-categories">0</h3>
+          <p>Categories</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-brands fa-whatsapp"></i></div>
+        <div class="stat-info">
+          <h3 id="stat-whatsapp-clicks">Active</h3>
+          <p>WhatsApp Sync</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-database"></i></div>
+        <div class="stat-info">
+          <h3>Free</h3>
+          <p>Database Storage</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Admin Workspace -->
+    <div class="admin-workspace">
+      <!-- Admin forms (Add/Edit and Settings) -->
+      <div class="admin-forms-col">
+        <!-- Form to Add/Edit Saree -->
+        <div class="admin-card" style="margin-bottom: 30px;">
+          <div class="admin-card-title">
+            <span id="form-action-title">Add Premium Saree</span>
+            <button id="form-reset-btn" style="display: none;">Cancel Edit</button>
+          </div>
+          <form class="admin-form" id="saree-management-form">
+            <input type="hidden" id="edit-saree-id">
+            
+            <div class="form-group">
+              <label for="form-saree-name">Saree Name *</label>
+              <input type="text" class="form-control" id="form-saree-name" required placeholder="e.g., Imperial Indigo Georgette Silk Saree">
+            </div>
+
+            <div class="admin-row">
+              <div class="form-group">
+                <label for="form-saree-price">Price (₹) *</label>
+                <input type="number" class="form-control" id="form-saree-price" required min="1" placeholder="e.g., 6500">
+              </div>
+              <div class="form-group">
+                <label for="form-saree-category">Category *</label>
+                <input type="text" class="form-control" id="form-saree-category" required placeholder="e.g., Banarasi Silk, Organza">
+              </div>
+            </div>
+
+            <div class="admin-row">
+              <div class="form-group">
+                <label for="form-saree-fabric">Fabric Material</label>
+                <input type="text" class="form-control" id="form-saree-fabric" placeholder="e.g., pure mulberry silk">
+              </div>
+              <div class="form-group">
+                <label for="form-saree-care">Care Instructions</label>
+                <input type="text" class="form-control" id="form-saree-care" placeholder="e.g., Dry clean only">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="form-saree-desc">Saree Description</label>
+              <textarea class="form-control" id="form-saree-desc" rows="3" placeholder="Tell the heritage story of this gorgeous saree..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="form-saree-insta">Instagram Post URL (Optional)</label>
+              <input type="url" class="form-control" id="form-saree-insta" placeholder="e.g. https://www.instagram.com/p/C_abc123/">
+            </div>
+
+            <!-- Image Files Multi-Uploader -->
+            <div class="form-group">
+              <label>Saree Images * (Upload multiple files for detail carousel view)</label>
+              <div class="upload-container">
+                <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                <span class="upload-label">Drag & Drop Image Files or Browse</span>
+                <span class="upload-hint">Format: JPG, PNG. First image will act as the primary listing card cover.</span>
+                <input type="file" class="upload-file-input" id="upload-image-file" accept="image/*" multiple>
+              </div>
+              <!-- Grid showing uploaded thumbs array -->
+              <div class="admin-multi-uploads-grid" id="image-upload-preview-grid">
+                <!-- Dynamically filled on file change -->
+              </div>
+            </div>
+
+            <!-- Video File / Embed Drag and Drop -->
+            <div class="form-group">
+              <label>Saree Video File (Upload local MP4/WebM) - Optional</label>
+              <div class="upload-container">
+                <i class="fa-solid fa-video upload-icon"></i>
+                <span class="upload-label">Drag & Drop Video or Browse</span>
+                <span class="upload-hint">Format: MP4, WebM. Keep video files small (< 5MB recommended).</span>
+                <input type="file" class="upload-file-input" id="upload-video-file" accept="video/*">
+              </div>
+              <div class="upload-preview" id="video-upload-preview-box">
+                <video src="" class="preview-video-box" id="video-upload-preview-vid" controls></video>
+                <button type="button" class="preview-remove" id="btn-remove-preview-vid">Remove Video</button>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-admin-submit" id="form-submit-btn">Add Saree to Catalog</button>
+          </form>
+        </div>
+
+        <!-- Store settings card -->
+        <div class="admin-card">
+          <div class="admin-card-title">Store Configuration Settings</div>
+          <form class="admin-form" id="store-settings-form">
+            <div class="settings-form-row">
+              <div class="form-group">
+                <label for="settings-whatsapp-phone">WhatsApp Business Number *</label>
+                <input type="text" class="form-control" id="settings-whatsapp-phone" required placeholder="Country code + number (e.g. 918978630473)">
+              </div>
+              <div class="form-group">
+                <label for="settings-admin-pass">Change Admin Password *</label>
+                <input type="password" class="form-control" id="settings-admin-pass" required placeholder="Enter new passcode">
+              </div>
+            </div>
+            
+            <div style="display: flex; gap: 15px;">
+              <button type="submit" class="btn-admin-submit" style="flex-grow: 1; padding: 12px;">Save Settings</button>
+              <button type="button" class="btn-secondary" id="btn-reset-catalog-defaults" style="padding: 12px; font-size: 0.8rem;">Reset to Seeds</button>
+            </div>
+
+            <!-- Instagram automatic integration instructions -->
+            <div class="admin-help-box">
+              <h5><i class="fa-brands fa-instagram"></i> Instagram Feed Auto-Sync</h5>
+              <p>Want your website to automatically pull live posts from your Instagram page? You can sign up for a free, automated live feed script on <code>Behold.so</code> or <code>Elfsight.com</code>, copy their HTML code, and we can load it instantly! Contact Deva support to hook it up, or manually upload lookbook listings by adding Instagram images to your curated lookbook grid.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Saree Catalog List Table -->
+      <div class="admin-card" style="height: fit-content;">
+        <div class="admin-card-title">Current Active Listings</div>
+        <div class="admin-table-container">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="admin-products-table-body">
+              <!-- Rendered Dynamically via JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+  <!-- ================= FLOATING FOOTER ================= -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo-box">
+          <img src="Images/logo.jpeg" alt="Vastram by Deva Footer Logo" class="footer-logo" id="footer-logo">
+          <div>
+            <h3 class="footer-title">VASTRAM</h3>
+            <span class="footer-tagline">by Deva</span>
+          </div>
+        </div>
+        <p class="footer-desc">Crafting pure, classic Indian ethnic heritage. Handloomed sarees customized and delivered to you completely free of premium charges.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Exclusive Collections</h4>
+        <div class="footer-links">
+          <a href="#catalog-start">Imperial Banarasi Silk</a>
+          <a href="#catalog-start">Kanjeevaram Handlooms</a>
+          <a href="#catalog-start">Ethereal Organza</a>
+          <a href="#catalog-start">Chanderi Classics</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shopping Information</h4>
+        <div class="footer-links">
+          <a href="#about-start">Our Weavers Legacy</a>
+          <a href="#about-start">Fabric Quality Standards</a>
+          <a href="#about-start">Blouse Stitching Guides</a>
+          <a href="#about-start">Returns & Exchanges</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact & Boutiques</h4>
+        <ul class="contact-info">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Hyderabad, Telangana, India</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>support@vastrambydeva.com</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span id="footer-whatsapp-display">+91 89786 30473</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Vastram by Deva. All Rights Reserved. Crafted with divine precision.</p>
+      <p>
+        <span class="admin-trigger" id="footer-admin-trigger"><i class="fa-solid fa-lock"></i> Staff Admin Console</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ================= WHATSAPP FLOATING BADGE ================= -->
+  <a href="https://wa.me/918978630473" class="whatsapp-float" id="whatsapp-floating-widget" target="_blank" aria-label="Connect on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+
+  <!-- ================= MODALS OVERLAYS ================= -->
+
+  <!-- 1. PRODUCT DETAIL MODAL (UPGRADED MEDIA SLIDER) -->
+  <div class="modal-overlay" id="product-detail-modal">
+    <div class="modal-card detail-modal-card">
+      <button class="modal-close" id="btn-close-detail" aria-label="Close details">&times;</button>
+      
+      <div class="detail-layout">
+        <!-- Media Panel with Multi-Image carousel support -->
+        <div class="detail-media-panel">
+          <div class="detail-media-container">
+            <img src="" alt="" class="detail-main-img" id="modal-detail-img">
+            <video src="" class="detail-video" id="modal-detail-vid" controls loop muted></video>
+          </div>
+          
+          <!-- Slider Clickable Thumbnails Grid -->
+          <div class="detail-thumbnails-container" id="modal-detail-thumbnails-list">
+            <!-- Dynamically populated in app.js -->
+          </div>
+
+          <!-- Toggle photo/video switchers -->
+          <div class="detail-media-toggle" id="modal-detail-media-toggle-container">
+            <button class="media-toggle-btn active" id="btn-toggle-photo">Image</button>
+            <button class="media-toggle-btn" id="btn-toggle-video">Video</button>
+          </div>
+        </div>
+
+        <!-- Info Panel -->
+        <div class="detail-info-panel">
+          <span class="detail-category" id="modal-detail-category">Silk</span>
+          <h3 class="detail-title" id="modal-detail-name">Imperial Banarasi Silk Saree</h3>
+          
+          <div class="detail-price-row">
+            <span class="detail-price" id="modal-detail-price">₹8,499</span>
+          </div>
+
+          <div class="detail-specs">
+            <div class="spec-item">
+              <span class="spec-label">Material:</span>
+              <span class="spec-val" id="modal-detail-fabric">Pure Mulberry Silk</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Care:</span>
+              <span class="spec-val" id="modal-detail-care">Dry Clean Only</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Included:</span>
+              <span class="spec-val">Unstitched running blouse piece (80cm)</span>
+            </div>
+          </div>
+
+          <span class="detail-desc-title">Craft Legacy & Details</span>
+          <p class="detail-desc" id="modal-detail-desc">A masterpiece woven with love. Designed with traditional motifs and finished with a classic golden border.</p>
+          
+          <div class="detail-actions">
+            <button class="btn-add-cart" id="modal-btn-add-to-cart">
+              <i class="fa-solid fa-cart-plus"></i> Add to Shopping Bag
+            </button>
+            <button class="btn-whatsapp-buy" id="modal-btn-whatsapp-buy">
+              <i class="fa-brands fa-whatsapp"></i> Order Direct on WhatsApp
+            </button>
+            <a href="" target="_blank" class="btn-insta-view" id="modal-btn-insta-view" style="display: none;">
+              <i class="fa-brands fa-instagram"></i> View Instagram Post
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- 2. CART SHOPPING BAG MODAL -->
+  <div class="modal-overlay" id="cart-modal">
+    <div class="modal-card cart-modal-card">
+      <button class="modal-close" id="btn-close-cart" aria-label="Close cart">&times;</button>
+      
+      <div class="cart-header">
+        <h3><i class="fa-solid fa-bag-shopping"></i> Your Shopping Bag</h3>
+      </div>
+
+      <!-- Scrollable list of cart items -->
+      <div class="cart-items-list" id="cart-items-container">
+        <!-- Rendered Dynamically via JS -->
+      </div>
+
+      <!-- Calculations card -->
+      <div class="cart-summary">
+        <div class="summary-row">
+          <span>Bag Total Items</span>
+          <span id="cart-summary-total-qty">0</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping & Taxes</span>
+          <span style="color: #25D366; font-weight: 600;">Complimentary</span>
+        </div>
+        <div class="summary-row">
+          <span>Grand Total</span>
+          <span id="cart-summary-total-price">₹0</span>
+        </div>
+      </div>
+
+      <!-- Checkout fields (Expands upon checkout click) -->
+      <form class="checkout-details-form" id="checkout-shipping-form">
+        <h4 class="checkout-title"><i class="fa-solid fa-truck"></i> Delivery Information</h4>
+        <div class="form-group">
+          <label for="checkout-name">Full Name *</label>
+          <input type="text" class="form-control" id="checkout-name" required placeholder="e.g. Aditi Sharma">
+        </div>
+        <div class="form-group">
+          <label for="checkout-phone">Contact Number *</label>
+          <input type="tel" class="form-control" id="checkout-phone" required placeholder="Mobile number with country code (e.g. 918978630473)">
+        </div>
+        <div class="form-group">
+          <label for="checkout-address">Shipping Address *</label>
+          <textarea class="form-control" id="checkout-address" rows="3" required placeholder="Complete home/studio address with PIN code..."></textarea>
+        </div>
+        <button type="submit" class="btn-whatsapp-buy" style="margin-top: 10px;">
+          <i class="fa-brands fa-whatsapp"></i> Confirm & Order via WhatsApp
+        </button>
+      </form>
+
+      <!-- Cart default footer -->
+      <div class="cart-actions" id="cart-default-actions-row">
+        <button class="btn-secondary" id="btn-cart-continue-shopping">Continue Shopping</button>
+        <button class="btn-checkout" id="btn-cart-proceed-checkout">Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- 3. STAFF PASSWORD VERIFICATION DIALOG -->
+  <div class="modal-overlay" id="admin-auth-modal">
+    <div class="modal-card pwd-card">
+      <button class="modal-close" id="btn-close-auth" aria-label="Close authentication">&times;</button>
+      
+      <div class="pwd-header">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>Security Verification</h3>
+        <p>Please enter your Staff Admin passcode to gain dashboard permissions.</p>
+      </div>
+
+      <form id="admin-passcode-form">
+        <div class="form-group">
+          <label for="admin-passcode-input">Admin Passcode</label>
+          <input type="password" class="form-control" id="admin-passcode-input" required placeholder="Enter passcode (Default: deva123)" autofocus>
+        </div>
+        <button type="submit" class="btn-pwd-submit">Unlock Console</button>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- ================= TOAST NOTIFICATION CONTAINER ================= -->
+  <div class="toast-container" id="toast-notifications-container"></div>
+
+
+  <!-- ================= PERSISTENT SCRIPTS ================= -->
+  <!-- Database layer (IndexedDB wrapper) -->
+  <script src="db.js"></script>
+  
+  <!-- Main application script -->
+  <script src="app.js"></script>
+
+</body>
+</html>
